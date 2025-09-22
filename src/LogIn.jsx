@@ -14,10 +14,7 @@ function LogIn() {
   const handlePostClick = async () => {
     setLoading(true);
     try {
-      // http://192.168.0.136:5000/login
-      // https://api.bsdvue.com:5000/login
-      //  https://36f6-73-83-200-52.ngrok-free.app
-      const response = await axios.post(`http://192.168.0.136:5000/login`, {
+      const response = await axios.post(`https://api.bsdvue.com:5000/login`, {
         username: username,
         password: password,
       });

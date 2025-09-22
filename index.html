@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BSD Vue</title>
+
+    <meta id="theme-color-meta" name="theme-color" content="#f3f4f6" />
+    <script>
+      (function () {
+        let isDark = localStorage.theme === "dark";
+        const themeColorMeta = document.getElementById("theme-color-meta");
+
+        if (isDark) {
+          document.documentElement.classList.add("dark");
+          document.documentElement.style.backgroundColor = "#111827"; // Prevents white flash
+          themeColorMeta.setAttribute("content", "#111827"); // Dark theme color
+        } else {
+          document.documentElement.style.backgroundColor = "#f3f4f6"; // Light mode default
+          themeColorMeta.setAttribute("content", "#f3f4f6"); // Light theme color
+        }
+      })();
+    </script>
+
+    <meta property="og:title" content="BSD Vue" />
+    <meta
+      property="og:description"
+      content="A powerful grade calculator for students in the Bellevue School District."
+    />
+    <meta name="author" content="EnvisionTech" />
+    <meta
+      name="keywords"
+      content="mosachi, studentvue, bsdvue, bsd, gradevue"
+    />
+    <meta property="og:image" content="https://bsdvue.com/ET.png" />
+
+    <meta property="og:url" content="https://bsdvue.com/" />
+    <meta property="og:type" content="website" />
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="apple-mobile-web-app-title" content="BSD Vue" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
